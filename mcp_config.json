@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "txt-to-worldbook": {
+      "command": "node",
+      "args": ["${PLUGIN_ROOT}/mcp-server.js"],
+      "env": {
+        "TWB_DEFAULT_OUTPUT_DIR": "d:\\agy相关资料\\worldbooks"
+      }
+    }
+  }
+}
