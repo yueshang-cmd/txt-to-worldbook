@@ -1,0 +1,12 @@
+{
+  "name": "txt-to-worldbook",
+  "displayName": "TXT/Word 转世界书",
+  "version": "0.1.0",
+  "description": "Convert TXT and DOCX novels into deduplicated SillyTavern/TavernInAGY World Info JSON with a rolling entity registry, writing-style extraction, and minor-NPC pooling.",
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "把这本 TXT 小说转成世界书，导出到默认目录",
+    "把这篇 DOCX 设定文档转成世界书并提取常驻文风词条",
+    "检查当前世界书项目的重复角色并把路人 NPC 收敛到 NPC 生成器"
+  ]
+}
